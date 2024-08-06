@@ -56,7 +56,7 @@ src
 3. [Loading Date](https://kit.svelte.dev/docs/load)
 
 ## Technologies used
-1. SveltKit : [AdonisJs](https://kit.svelte.dev/docs/introduction).
+1. SveltKit : [SveltKit](https://kit.svelte.dev/docs/introduction).
 2. CSS framework : [Tailwind](https://tailwindcss.com/docs/installation)
 3. Components : [flowbite-svelte](https://flowbite-svelte.com/docs/pages/introduction)
 4. Icons : [Iconify](https://iconify.design/docs/)
