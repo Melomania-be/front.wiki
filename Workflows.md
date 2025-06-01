@@ -36,7 +36,6 @@ This repository contains GitHub Actions workflows to automate deployment, versio
 - Build the application using `_build.yml`
 - Whitelist runner IP, transfer files using `rsync` (twice for Imunify360 compatibility)
 - Restart Node.js app with `cloudlinux-selector`
-- Run migrations/seeds
 - Clean up SSH and artifacts
 
 ---
