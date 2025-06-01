@@ -18,7 +18,6 @@ This repository contains GitHub Actions workflows to automate deployment, versio
 - [Create Release](#create-release)
 - [Disable Branch Protection](#disable-branch-protection)
 - [Enable Branch Protection](#enable-branch-protection)
-- [Node.js CI Workflow](#nodejs-ci-workflow)
 
 ---
 
@@ -98,10 +97,3 @@ This repository contains GitHub Actions workflows to automate deployment, versio
 ### Enable Branch Protection
 **File:** `.github/workflows/_enable_protection.yml`  
 **Description:** Restores branch protection after automatic operations are complete.
-
----
-
-### Node.js CI Workflow
-**File:** `.github/workflows/node.js.yml`  
-**Description:** Linting, testing, and CI steps for Node.js-based applications.  
-Primarily used for validation in PRs or reusable CI tasks.
