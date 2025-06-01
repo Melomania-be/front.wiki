@@ -51,7 +51,7 @@ src
 
 ## Workflows
 
-
+[Workflow page](https://github.com/Melomania-be/front/wiki/Workflows)
 
 ## Digging deeper
 
